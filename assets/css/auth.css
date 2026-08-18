@@ -1,0 +1,97 @@
+.auth-page {
+    min-height: 100vh;
+    padding: 145px 0 80px;
+    background:
+      radial-gradient(circle at 15% 20%, rgba(225,29,46,.16), transparent 30%),
+      radial-gradient(circle at 90% 80%, rgba(225,29,46,.09), transparent 30%),
+      #0a0d12;
+}
+.auth-shell {
+    max-width: 1050px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: rgba(18,22,30,.95);
+    border: 1px solid rgba(255,255,255,.09);
+    border-radius: 28px;
+    overflow: hidden;
+    box-shadow: 0 35px 90px rgba(0,0,0,.45);
+}
+.auth-visual {
+    padding: 60px;
+    min-height: 620px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background:
+      linear-gradient(135deg, rgba(8,10,14,.88), rgba(225,29,46,.18)),
+      url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80") center/cover;
+}
+.auth-visual h1 { font-size: clamp(3rem, 5vw, 5rem); line-height: .95; font-weight: 850; letter-spacing: -.06em; margin: 18px 0; }
+.auth-visual h1 span { color: #ed2939; }
+.auth-visual p { color: #c4cad4; max-width: 430px; line-height: 1.8; }
+.auth-points { margin-top: 25px; display: grid; gap: 12px; color: #e8ebf0; }
+.auth-points i { color: #ff5964; margin-right: 10px; }
+.auth-form { padding: 60px; align-self: center; }
+.auth-form h2 { font-size: 2.2rem; font-weight: 800; }
+.mp-input {
+    background: #0d1118 !important;
+    color: #fff !important;
+    border: 1px solid rgba(255,255,255,.12) !important;
+    border-radius: 11px;
+    padding: .9rem 1rem;
+}
+.mp-input:focus { border-color: #e11d2e !important; box-shadow: 0 0 0 .2rem rgba(225,29,46,.12) !important; }
+.demo-box { padding: 14px 16px; background: rgba(225,29,46,.07); border: 1px solid rgba(225,29,46,.2); border-radius: 12px; }
+.demo-box strong, .demo-box span { display: block; }
+.demo-box span { color: #aeb5c2; font-size: .85rem; margin-top: 4px; }
+.dashboard-page { min-height: 100vh; padding-top: 125px; background: #0a0d12; }
+.dashboard-head { display:flex; justify-content:space-between; gap:20px; align-items:flex-end; }
+.dashboard-head h1 { font-size: clamp(2.2rem, 4vw, 4rem); font-weight: 800; letter-spacing: -.05em; }
+.dashboard-card {
+    position: relative;
+    height: 100%;
+    padding: 28px;
+    border-radius: 20px;
+    background: linear-gradient(145deg,#171c25,#10141b);
+    border: 1px solid rgba(255,255,255,.08);
+    transition: .25s ease;
+}
+.dashboard-card:hover { transform: translateY(-6px); border-color: rgba(225,29,46,.4); }
+.card-arrow { position:absolute; top:25px; right:25px; color:#ff5964; }
+@media (max-width: 850px) {
+    .auth-shell { grid-template-columns: 1fr; }
+    .auth-visual { min-height: 380px; padding: 40px; }
+    .auth-form { padding: 40px 28px; }
+    .dashboard-head { align-items:flex-start; flex-direction:column; }
+}
+
+/* Separate MechPoint portal access */
+.role-switch {
+    border-top: 1px solid rgba(255,255,255,.08);
+    padding-top: 18px;
+}
+.role-switch a {
+    display: inline-flex;
+    margin-right: 18px;
+    margin-bottom: 7px;
+    color: #dfe3ea;
+    text-decoration: none;
+    font-weight: 600;
+}
+.role-switch a:hover { color: #ff4d59; }
+.portal-picker { max-width: 1180px; margin: 0 auto; padding: 50px 0 90px; }
+.portal-picker h1 { font-size: clamp(2.7rem, 5vw, 5rem); font-weight: 850; letter-spacing: -.055em; }
+.portal-picker h1 span { color: #ef3340; }
+.portal-picker > .text-center p { max-width: 650px; }
+.portal-card {
+    display: block; height: 100%; padding: 34px; border-radius: 22px;
+    background: linear-gradient(145deg,#171c25,#10141b);
+    border: 1px solid rgba(255,255,255,.09); color: #fff; text-decoration: none;
+    transition: .25s ease; box-shadow: 0 18px 45px rgba(0,0,0,.18);
+}
+.portal-card:hover { transform: translateY(-7px); border-color: rgba(239,51,64,.55); color: #fff; box-shadow: 0 25px 60px rgba(0,0,0,.28); }
+.portal-icon { width: 60px; height: 60px; display: grid; place-items: center; border-radius: 16px; background: rgba(239,51,64,.12); color: #ff4d59; font-size: 1.5rem; margin-bottom: 26px; }
+.portal-card h3 { font-weight: 800; margin-bottom: 10px; }
+.portal-card p { color: #7e8999; line-height: 1.7; min-height: 82px; }
+.portal-card span { color: #ff4d59; font-weight: 700; }

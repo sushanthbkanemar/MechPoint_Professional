@@ -1,0 +1,150 @@
+:root {
+    --mp-red: #e11d2e;
+    --mp-red-dark: #b80f1d;
+    --mp-black: #090b10;
+    --mp-dark: #11151d;
+    --mp-card: #171c25;
+    --mp-text: #f5f7fb;
+    --mp-muted: #a8b0bf;
+    --mp-border: rgba(255,255,255,.09);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+    margin: 0;
+    background: #0b0e13;
+    color: var(--mp-text);
+    font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+a { text-decoration: none; }
+.mp-navbar {
+    background: rgba(7,9,13,.82);
+    backdrop-filter: blur(18px);
+    border-bottom: 1px solid rgba(255,255,255,.07);
+}
+.navbar-brand { letter-spacing: .08em; }
+.navbar-brand > span:last-child { color: var(--mp-red); }
+.brand-mark {
+    display: inline-grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    margin-right: 7px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, var(--mp-red), #ff5a63);
+    color: #fff;
+}
+.nav-link { color: #d9dde6 !important; font-weight: 500; }
+.nav-link:hover { color: #fff !important; }
+.mp-btn {
+    border: 0;
+    border-radius: 10px;
+    padding: .72rem 1.15rem;
+    box-shadow: 0 10px 30px rgba(225,29,46,.2);
+}
+.hero {
+    min-height: 92vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    background:
+        linear-gradient(90deg, rgba(5,7,11,.96) 0%, rgba(5,7,11,.78) 45%, rgba(5,7,11,.48) 100%),
+        url("https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=2200&q=85") center/cover;
+}
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 520px;
+    height: 520px;
+    right: -180px;
+    top: 100px;
+    border-radius: 50%;
+    background: rgba(225,29,46,.18);
+    filter: blur(100px);
+}
+.hero-content { position: relative; z-index: 2; padding-top: 80px; }
+.eyebrow {
+    color: #ff5964;
+    font-size: .78rem;
+    font-weight: 800;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+}
+.hero h1 {
+    max-width: 760px;
+    font-size: clamp(3rem, 7vw, 6.4rem);
+    line-height: .96;
+    font-weight: 850;
+    letter-spacing: -.055em;
+}
+.hero h1 span { color: var(--mp-red); }
+.hero p { max-width: 650px; color: #c5cbd5; font-size: 1.08rem; line-height: 1.75; }
+.stat-strip {
+    margin-top: -65px;
+    position: relative;
+    z-index: 5;
+}
+.stat-card {
+    height: 100%;
+    padding: 25px;
+    background: rgba(20,24,32,.92);
+    border: 1px solid var(--mp-border);
+    border-radius: 18px;
+    box-shadow: 0 20px 50px rgba(0,0,0,.25);
+}
+.stat-card strong { display: block; font-size: 1.7rem; }
+.stat-card small { color: var(--mp-muted); }
+.section { padding: 105px 0; }
+.section-title {
+    font-size: clamp(2rem, 4vw, 3.6rem);
+    font-weight: 800;
+    letter-spacing: -.04em;
+}
+.section-subtitle { color: var(--mp-muted); max-width: 680px; line-height: 1.8; }
+.service-card {
+    height: 100%;
+    padding: 30px;
+    background: linear-gradient(145deg, #171c25, #10141b);
+    border: 1px solid var(--mp-border);
+    border-radius: 22px;
+    transition: .3s ease;
+}
+.service-card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(225,29,46,.5);
+    box-shadow: 0 24px 55px rgba(0,0,0,.28);
+}
+.service-icon {
+    width: 55px;
+    height: 55px;
+    display: grid;
+    place-items: center;
+    border-radius: 16px;
+    background: rgba(225,29,46,.12);
+    color: #ff5a64;
+    font-size: 1.35rem;
+}
+.cta {
+    border: 1px solid rgba(225,29,46,.28);
+    border-radius: 28px;
+    padding: 55px;
+    background:
+        radial-gradient(circle at 90% 10%, rgba(225,29,46,.2), transparent 35%),
+        linear-gradient(135deg, #17131a, #10141b);
+}
+.mp-footer { background: #07090d; }
+.mp-footer a { display: block; color: #aeb5c2; margin: .55rem 0; }
+.mp-footer a:hover { color: #fff; }
+.reveal { opacity: 0; transform: translateY(22px); transition: .7s ease; }
+.reveal.show { opacity: 1; transform: translateY(0); }
+@media (max-width: 991px) {
+    .hero { min-height: 82vh; }
+    .stat-strip { margin-top: -25px; }
+}
+@media (max-width: 576px) {
+    .hero h1 { font-size: 3.1rem; }
+    .section { padding: 75px 0; }
+    .cta { padding: 30px; }
+}

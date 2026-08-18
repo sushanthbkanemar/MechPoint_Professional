@@ -1,0 +1,443 @@
+/* =========================================================
+   FIND GARAGE PAGE
+   ========================================================= */
+
+/* -------------------------
+   GARAGE GRID
+------------------------- */
+
+.find-garage-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+
+/* -------------------------
+   GARAGE CARD
+------------------------- */
+
+.find-garage-card {
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+    transition: .25s ease;
+}
+
+.find-garage-card::before {
+    content: "";
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    right: -80px;
+    bottom: -100px;
+    border-radius: 50%;
+    background: rgba(239, 68, 68, .06);
+    pointer-events: none;
+}
+
+.find-garage-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(239, 68, 68, .45);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, .22);
+}
+
+
+/* -------------------------
+   GARAGE HEADING
+------------------------- */
+
+.garage-heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.garage-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 13px;
+    display: grid;
+    place-items: center;
+    background: rgba(239, 68, 68, .11);
+    color: #ff5662;
+    font-size: 1.15rem;
+    flex-shrink: 0;
+}
+
+.garage-name {
+    font-size: 1.5rem !important;
+    margin: 8px 0 6px !important;
+}
+
+.garage-description {
+    min-height: 48px;
+}
+
+
+/* -------------------------
+   GARAGE DETAILS
+------------------------- */
+
+.garage-meta {
+    display: grid;
+    gap: 9px;
+    margin: 18px 0 20px;
+}
+
+.garage-meta span {
+    display: flex;
+    gap: 9px;
+    align-items: flex-start;
+    color: #8993a3;
+    font-size: .78rem;
+}
+
+.garage-meta i {
+    color: #ff5662;
+    margin-top: 2px;
+}
+
+
+/* -------------------------
+   BOOK BUTTON
+------------------------- */
+
+.garage-book {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* =========================================================
+   FIND GARAGE HEADER
+   Dashboard button on RIGHT side
+   ========================================================= */
+
+.customer-page .customer-head {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: flex-start !important;
+    justify-content: space-between !important;
+    width: 100% !important;
+    gap: 30px !important;
+    margin-bottom: 30px !important;
+}
+
+.customer-page .customer-head > div {
+    flex: 1 !important;
+    min-width: 0;
+}
+
+.customer-page .customer-head > a {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: auto !important;
+    flex-shrink: 0 !important;
+    margin-left: auto !important;
+    margin-top: 5px !important;
+    align-self: flex-start !important;
+    white-space: nowrap !important;
+}
+
+
+/* =========================================================
+   SEARCH SECTION
+   ========================================================= */
+
+.find-garage-search {
+    width: 100%;
+}
+
+.find-garage-search form {
+    width: 100%;
+}
+
+
+/* =========================================================
+   SEARCH RESULTS HEADER
+   ========================================================= */
+
+.find-garage-results-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.find-garage-results-head h2 {
+    margin: 5px 0;
+}
+
+.find-garage-results-head p {
+    color: #8993a3;
+    margin: 0;
+}
+
+
+/* =========================================================
+   GARAGE IMAGE
+   ========================================================= */
+
+.garage-image {
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+    border-radius: 18px 18px 0 0;
+    background: #0b1017;
+}
+
+.garage-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* =========================================================
+   GARAGE CARD CONTENT
+   ========================================================= */
+
+.garage-card-content {
+    position: relative;
+    z-index: 1;
+    padding: 24px;
+}
+
+
+/* =========================================================
+   GARAGE STATUS
+   ========================================================= */
+
+.garage-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 11px;
+    border-radius: 999px;
+    font-size: .65rem;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.garage-status.available {
+    color: #67e8a5;
+    background: rgba(34, 197, 94, .10);
+    border: 1px solid rgba(34, 197, 94, .18);
+}
+
+.garage-status.unavailable {
+    color: #ff9898;
+    background: rgba(239, 68, 68, .10);
+    border: 1px solid rgba(239, 68, 68, .18);
+}
+
+
+/* =========================================================
+   GARAGE RATING
+   ========================================================= */
+
+.garage-rating {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 10px 0;
+}
+
+.garage-rating .stars {
+    color: #f6c453;
+    letter-spacing: 2px;
+}
+
+.garage-rating .rating-number {
+    color: #d5d9e0;
+    font-size: .8rem;
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   SERVICES PROVIDED
+   ========================================================= */
+
+.garage-services {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin: 15px 0 20px;
+}
+
+.garage-service-tag {
+    padding: 6px 10px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, .045);
+    border: 1px solid rgba(255, 255, 255, .08);
+    color: #aeb7c5;
+    font-size: .7rem;
+}
+
+
+/* =========================================================
+   EMPTY SEARCH RESULT
+   ========================================================= */
+
+.find-garage-empty {
+    text-align: center;
+    padding: 70px 25px;
+    border: 1px dashed rgba(255, 255, 255, .12);
+    border-radius: 20px;
+    background: #11161e;
+}
+
+.find-garage-empty-icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.find-garage-empty h3 {
+    margin: 0 0 8px;
+}
+
+.find-garage-empty p {
+    color: #737e8e;
+    margin: 0;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 800px) {
+
+    .find-garage-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .customer-page .customer-head {
+        flex-direction: row !important;
+        align-items: flex-start !important;
+    }
+
+    .customer-page .customer-head > a {
+        margin-left: auto !important;
+    }
+
+    .find-garage-results-head {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .customer-page .customer-head {
+        flex-direction: column !important;
+    }
+
+    .customer-page .customer-head > a {
+        margin-left: 0 !important;
+        margin-top: 10px !important;
+    }
+
+    .garage-heading {
+        gap: 12px;
+    }
+
+    .garage-name {
+        font-size: 1.3rem !important;
+    }
+
+    .garage-image {
+        height: 190px;
+    }
+}
+
+
+@media (max-width: 500px) {
+
+    .garage-card-content {
+        padding: 20px;
+    }
+
+    .garage-image {
+        height: 170px;
+    }
+}
+/* FIND GARAGE - DASHBOARD BUTTON */
+
+.customer-page .customer-head {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: flex-start !important;
+    justify-content: space-between !important;
+    width: 100% !important;
+    gap: 30px !important;
+}
+
+.customer-page .customer-head > div {
+    flex: 1 !important;
+}
+
+.customer-page .customer-head > a {
+    flex-shrink: 0 !important;
+    margin-left: auto !important;
+    margin-top: 5px !important;
+    white-space: nowrap !important;
+}
+
+
+/* Mobile */
+@media (max-width: 800px) {
+    .customer-page .customer-head {
+        flex-direction: column !important;
+    }
+
+    .customer-page .customer-head > a {
+        margin-left: 0 !important;
+        margin-top: 10px !important;
+    }
+}
+/* =========================================================
+   FIND GARAGE - TITLE
+   Match My Bills heading
+   ========================================================= */
+
+.customer-head h1 {
+    font-size: clamp(3.5rem, 5vw, 4.8rem) !important;
+    font-weight: 900 !important;
+    line-height: 0.95 !important;
+    letter-spacing: -0.065em !important;
+    margin: 0.45rem 0 0.7rem !important;
+}
+
+/* Keep the heading area clean */
+.customer-head {
+    width: 100% !important;
+}
+
+/* Dashboard stays on the right */
+.customer-head > a {
+    position: absolute !important;
+    right: 0 !important;
+    top: 0 !important;
+    margin: 0 !important;
+}
+
+/* Mobile */
+@media (max-width: 800px) {
+    .customer-head h1 {
+        font-size: 3.5rem !important;
+    }
+}
+
+@media (max-width: 500px) {
+    .customer-head h1 {
+        font-size: 2.8rem !important;
+    }
+}

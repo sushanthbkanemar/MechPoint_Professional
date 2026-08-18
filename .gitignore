@@ -1,0 +1,12 @@
+# XAMPP / local files
+xampp/
+*.log
+
+# IDE / OS files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Temporary uploads
+assets/uploads/*
+!assets/uploads/.gitkeep
